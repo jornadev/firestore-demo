@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "700893254695",
+    "project_id": "fir-banco-d9e88",
+    "storage_bucket": "fir-banco-d9e88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700893254695:android:a746c73eb09a2116dfaa02",
+        "android_client_info": {
+          "package_name": "br.com.uri.firebase_banco"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL16F67UIJpHgwkZoK7LRw755HEfPXfhI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
